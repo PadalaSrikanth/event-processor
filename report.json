@@ -1,0 +1,93 @@
+{
+  "sessions": [
+    {
+      "session": "ab12",
+      "first_ts": "2026-04-20T10:01:03Z",
+      "last_ts": "2026-04-20T10:01:10Z",
+      "users": [
+        "jdoe"
+      ],
+      "ips": [
+        "10.12.4.7"
+      ],
+      "outcome": "SUCCESS",
+      "events": [
+        "AUTH_FAIL",
+        "AUTH_FAIL",
+        "AUTH_FAIL",
+        "AUTH_SUCCESS"
+      ]
+    },
+    {
+      "session": "cd34",
+      "first_ts": "2026-04-20T10:02:00Z",
+      "last_ts": "2026-04-20T10:02:00Z",
+      "users": [
+        "asmith"
+      ],
+      "ips": [
+        "192.168.1.1"
+      ],
+      "outcome": "SUCCESS",
+      "events": [
+        "AUTH_SUCCESS"
+      ]
+    },
+    {
+      "session": "ef56",
+      "first_ts": "2026-04-20T10:03:00Z",
+      "last_ts": "2026-04-20T10:03:05Z",
+      "users": [
+        "bjones"
+      ],
+      "ips": [
+        "10.0.0.5",
+        "10.0.0.6"
+      ],
+      "outcome": "FAILED",
+      "events": [
+        "AUTH_FAIL",
+        "AUTH_FAIL",
+        "AUTH_FAIL"
+      ]
+    },
+    {
+      "session": "gh78",
+      "first_ts": "2026-04-20T10:04:00Z",
+      "last_ts": "2026-04-20T10:04:00Z",
+      "users": [
+        "cking"
+      ],
+      "ips": [
+        "172.16.0.10"
+      ],
+      "outcome": "SUCCESS",
+      "events": [
+        "AUTH_SUCCESS"
+      ]
+    },
+    {
+      "session": "ij90",
+      "first_ts": "2026-04-20T10:05:00Z",
+      "last_ts": "2026-04-20T10:05:04Z",
+      "users": [
+        "dlee"
+      ],
+      "ips": [
+        "10.12.4.8"
+      ],
+      "outcome": "SUCCESS",
+      "events": [
+        "AUTH_FAIL",
+        "AUTH_FAIL",
+        "AUTH_SUCCESS"
+      ]
+    }
+  ],
+  "suspicious": [
+    {
+      "session": "ef56",
+      "reason": "Failures from multiple IPs"
+    }
+  ]
+}

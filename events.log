@@ -1,0 +1,13 @@
+2026-04-20T10:01:03Z | sess=ab12 | user=jdoe | ip=10.12.4.7 | EVENT=AUTH_FAIL
+2026-04-20T10:01:05Z | sess=ab12 | user=jdoe | ip=10.12.4.7 | EVENT=AUTH_FAIL
+2026-04-20T10:01:07Z | sess=ab12 | user=jdoe | ip=10.12.4.7 | EVENT=AUTH_FAIL
+2026-04-20T10:01:10Z | sess=ab12 | user=jdoe | ip=10.12.4.7 | EVENT=AUTH_SUCCESS
+2026-04-20T10:02:00Z | sess=cd34 | user=asmith | ip=192.168.1.1 | EVENT=AUTH_SUCCESS
+2026-04-20T10:03:00Z | sess=ef56 | user=bjones | ip=10.0.0.5 | EVENT=AUTH_FAIL
+2026-04-20T10:03:02Z | sess=ef56 | user=bjones | ip=10.0.0.6 | EVENT=AUTH_FAIL
+2026-04-20T10:03:05Z | sess=ef56 | user=bjones | ip=10.0.0.5 | EVENT=AUTH_FAIL
+bad line without separators
+2026-04-20T10:04:00Z | sess=gh78 | user=cking | ip=172.16.0.10 | EVENT=AUTH_SUCCESS
+2026-04-20T10:05:00Z | sess=ij90 | user=dlee | ip=10.12.4.8 | EVENT=AUTH_FAIL
+2026-04-20T10:05:02Z | sess=ij90 | user=dlee | ip=10.12.4.8 | EVENT=AUTH_FAIL
+2026-04-20T10:05:04Z | sess=ij90 | user=dlee | ip=10.12.4.8 | EVENT=AUTH_SUCCESS
